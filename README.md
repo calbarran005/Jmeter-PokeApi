@@ -14,12 +14,12 @@ Necesita JMeter 5.6.3 con el plugin **Custom Thread Groups**, que se instala des
 
 ## User Defined Variables
 
-En *Test Plan > User Defined Variables*:
+ *Test Plan -> User Defined Variables*:
 
 | Variable | Valor |
 | --- | --- |
 | `host_pokeapi` | `pokeapi.co` |
-| `ruta_txt_pokemos_evoluciones` | `C:/Users/thema/Desktop/` (carpeta donde se crea `pokemon-evoluciones.txt` modificar segun la ruta donde uno quiera q se genere el txt , terminar en `/`) |
+| `ruta_txt_pokemos_evoluciones` | `C:/TU_RUTA` (carpeta donde se creará `pokemon-evoluciones.txt` modificar segun la ruta donde uno quiera q se genere el txt , terminar en `/`) |
 | `archivo_salida` | `${ruta_txt_pokemos_evoluciones}pokemon-evoluciones.txt` |
 
 ## Carga del CSV con los IDs
